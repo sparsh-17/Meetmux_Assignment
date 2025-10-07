@@ -1,7 +1,7 @@
-# 💬 Chat Quality Evaluation System
+# 💬 Chatbot Interaction Evaluation System
 
 ## 📘 Overview
-The **Chat Quality Evaluation System** is an AI-based text generation project built using the **GPT-2 Transformer model**.  
+The **Chatbot Interaction Evaluation System** is an AI-based text generation project built using the **GPT-2 Transformer model**.  
 It takes a user’s chat message as input and predicts the most relevant reply, trained on a single dataset containing conversational data.  
 This project demonstrates how natural language models can generate human-like responses suitable for chatbots, virtual assistants, and conversation simulators.
 
